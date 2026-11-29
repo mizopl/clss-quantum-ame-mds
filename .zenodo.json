@@ -1,0 +1,33 @@
+{
+  "title": "Explicit Constructions and Purity Audit for Quantum AME States (n <= 20) and MDS Codes (v1.0.0)",
+  "upload_type": "software",
+  "description": "Explicit constructions, exact finite-field algebraic certificates, and standalone offline verification scripts for quantum Absolutely Maximally Entangled (AME) states (n <= 20) and quantum MDS stabilizer codes (pure circulant, Hermitian MDS, SO(10), [[13,1,7]]_5, 5 codes over F_5..F_9 published in codetables.de, and a 1,008-cell Huber-Wyderka table audit). Limitations first: covers only the explicitly constructed finite parameter cells and mechanical purity checks; does not claim general non-existence theorems outside verified entries.",
+  "creators": [
+    {
+      "name": "we* (@mizopl)",
+      "affiliation": "Independent (https://github.com/mizopl/we-star)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum information",
+    "AME states",
+    "quantum MDS codes",
+    "stabilizer codes",
+    "codetables",
+    "Huber-Wyderka table",
+    "reproducible verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mizopl/we-star",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.codetables.de/",
+      "relation": "references",
+      "resource_type": "other"
+    }
+  ]
+}
