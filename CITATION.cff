@@ -1,11 +1,15 @@
 cff-version: 1.2.0
-message: "If you reference these quantum AME state or MDS stabilizer code certificates, please cite this archive."
+message: "If you reference these quantum AME state or MDS stabilizer code certificates, you can use the metadata below."
 type: software
 title: "Explicit Constructions and Purity Audit for Quantum AME States (n <= 20) and MDS Codes"
 version: "1.0.0"
 date-released: "2026-11-29"
+doi: "10.5281/zenodo.24651264"
 authors:
-  - name: "we* (@mizopl)"
-    website: "https://github.com/mizopl/we-star"
+  - family-names: "mizopl"
+    alias: "we*"
+    orcid: "https://orcid.org/0009-0006-0288-4294"
+    affiliation: "Independent Researcher"
 repository-code: "https://github.com/mizopl/clss-quantum-ame-mds"
+url: "https://github.com/mizopl/clss-quantum-ame-mds"
 license: MIT
