@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you reference these quantum AME state or MDS stabilizer code certificates, you can use the metadata below."
 type: software
 title: "Explicit Constructions and Purity Audit for Quantum AME States (n <= 20) and MDS Codes"
-version: "1.0.0"
-date-released: "2026-11-29"
+version: "1.0.1"
+date-released: "2027-01-01"
 doi: "10.5281/zenodo.24651264"
 authors:
   - family-names: "mizopl"

@@ -1,0 +1,30 @@
+name: Verify AME & MDS Certificates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify SHA256SUMS.txt integrity
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Run standalone AME/MDS purity & distance verifier
+        run: python3 -B verify_all_ame_submissions.py
